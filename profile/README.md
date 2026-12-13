@@ -1,0 +1,36 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/skelf-labs/.github/main/profile/assets/skelf-banner.png" alt="Skelf Labs: open frontier research, built in Scotland" width="100%">
+</p>
+
+**Skelf Labs is an open-research AI lab in Scotland.** We work across the whole stack: the models, the GPU runtimes
+that train and serve them, the silicon they run on, and the RL environments and data that teach them. We release
+code, environments and results so anyone can check the work, including the experiments that didn't pan out.
+
+## Releases
+
+| | | |
+|---|---|---|
+| **[gpuemu](https://github.com/skelf-labs/gpuemu)** | GPU & runtime | Catch silently-wrong GPU kernels before they reach production. A GPU-less correctness oracle for CUDA and Triton kernels. |
+| **[waremax](https://github.com/skelf-labs/waremax)** | RL environments | A deterministic warehouse-robotics simulator and Gymnasium RL environment for task allocation in robotic fulfilment. |
+
+## Research areas
+
+- **Models.** Architectures that store what they know in addressable memory, model edits as typed and verifiable programs, and small specialised models that run on the CPUs people already own.
+- **GPU & runtime.** Kernel correctness, serving runtimes, and the communication and low-precision layers of large-scale training.
+- **Silicon.** Accelerators designed for inference first and for agents first.
+- **RL environments & data.** Environments, sandboxes and verifiable tasks for training agents: code, the web, robotics and populations of simulated people.
+
+## How we work
+
+- **Runnable research.** A result ships with the code and benchmark behind it.
+- **Measured claims.** We say what was compared with what, on which hardware.
+- **Standard interfaces.** Environments plug into the tools people already train with.
+- **Open licences.** Releases are MIT or Apache-2.0.
+
+## Why Scotland
+
+Scotland's universities have a long habit of giving their research tools away: Edinburgh's DEC-10 Prolog,
+Festival speech synthesis and Moses machine translation, and Glasgow's Terrier search engine all travelled far
+beyond the places that built them. We work in that tradition.
+
+*Skelf* is Scots for a thin layer, a lamina or a splinter. We build the stack one layer at a time.

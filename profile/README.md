@@ -3,7 +3,8 @@
 </p>
 
 **Skelf Labs is an open-research AI lab in Scotland.** We work across the whole stack: the models, the GPU runtimes
-that train and serve them, the silicon they run on, and the RL environments and data that teach them. We release
+that train and serve them, the silicon they run on, the RL environments and data that teach them, and the assurance
+that lets others trust them. We release
 code, environments and results so anyone can check the work, including the experiments that didn't pan out.
 
 ## Releases
@@ -19,6 +20,7 @@ code, environments and results so anyone can check the work, including the exper
 - **GPU & runtime.** Kernel correctness, serving runtimes, and the communication and low-precision layers of large-scale training.
 - **Silicon.** Accelerators designed for inference first and for agents first.
 - **RL environments & data.** Environments, sandboxes and verifiable tasks for training agents: code, the web, robotics and populations of simulated people.
+- **Assurance.** Evidence that models and agents behave as claimed: catching weight theft and tampering, watching agents in production, and open risk-data standards, so smaller model builders can ship with confidence. This is where the lab's research meets industry.
 
 ## How we work
 

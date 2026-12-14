@@ -7,19 +7,20 @@ that train and serve them, the silicon they run on, the RL environments and data
 that lets others trust them. We release
 code, environments and results so anyone can check the work, including the experiments that didn't pan out.
 
-## Releases
+## Public releases
 
-| | | |
-|---|---|---|
-| **[gpuemu](https://github.com/skelf-labs/gpuemu)** | GPU & runtime | Catch silently-wrong GPU kernels before they reach production. A GPU-less correctness oracle for CUDA and Triton kernels. |
-| **[waremax](https://github.com/skelf-labs/waremax)** | RL environments | A deterministic warehouse-robotics simulator and Gymnasium RL environment for task allocation in robotic fulfilment. |
+**[gpuemu](https://github.com/skelf-labs/gpuemu)** · GPU & runtime<br>
+Correctness testing for CUDA and Triton kernels: operator-aware input fuzzing, CPU reference checks and replayable failures.
+
+**[waremax](https://github.com/skelf-labs/waremax)** · RL environments<br>
+A deterministic warehouse world for reinforcement learning: Gymnasium environments, heuristic baselines and the same seed giving the same trajectory, every time.
 
 ## Research areas
 
 - **Models.** Architectures that store what they know in addressable memory, model edits as typed and verifiable programs, and small specialised models that run on the CPUs people already own.
 - **GPU & runtime.** Kernel correctness, serving runtimes, and the communication and low-precision layers of large-scale training.
 - **Silicon.** Accelerators designed for inference first and for agents first.
-- **RL environments & data.** Environments, sandboxes and verifiable tasks for training agents: code, the web, robotics and populations of simulated people.
+- **RL environments & data.** Worlds that check their own answers: deterministic environments where success is measured rather than judged, for classical RL and for language-model agents using tools, with strong non-learned baselines and the data they produce.
 - **Assurance.** Evidence that models and agents behave as claimed: catching weight theft and tampering, watching agents in production, and open risk-data standards, so smaller model builders can ship with confidence. This is where the lab's research meets industry.
 
 ## How we work

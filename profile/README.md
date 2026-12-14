@@ -13,7 +13,7 @@ code, environments and results so anyone can check the work, including the exper
 Correctness testing for CUDA and Triton kernels: operator-aware input fuzzing, CPU reference checks and replayable failures.
 
 **[waremax](https://github.com/skelf-labs/waremax)** · RL environments<br>
-A deterministic warehouse world for reinforcement learning: Gymnasium environments, heuristic baselines and the same seed giving the same trajectory, every time.
+A deterministic warehouse world for reinforcement learning: versioned Gymnasium environments, baselines over 30 seeds with confidence intervals, and an experimental tool interface for LLM agents scored by the simulator, not a judge.
 
 ## Research areas
 

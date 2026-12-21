@@ -12,8 +12,8 @@ code, environments and results so anyone can check the work, including the exper
 **[gpuemu](https://github.com/skelf-labs/gpuemu)** · GPU & runtime<br>
 Correctness testing for CUDA and Triton kernels: operator-aware input fuzzing, CPU reference checks and replayable failures. Its evaluation corpus, [gpuemu-corpus](https://github.com/skelf-labs/gpuemu-corpus), is public: 26 operations, 10 seeded bugs and 16 correct controls.
 
-**[waremax](https://github.com/skelf-labs/waremax)** · RL environments<br>
-A deterministic warehouse world for reinforcement learning: versioned Gymnasium environments, baselines over 30 seeds with confidence intervals, and an experimental tool interface for LLM agents scored by the simulator, not a judge. Its v1 scenarios are selected for measured headroom, using simulator forks to bound how much better dispatching could be ([method](https://github.com/skelf-labs/waremax/blob/main/docs/headroom.md)).
+**[waremax](https://github.com/governor-labs/waremax)** · RL environments<br>
+A deterministic warehouse world for reinforcement learning: versioned Gymnasium environments, baselines over 30 seeds with confidence intervals, and an experimental tool interface for LLM agents scored by the simulator, not a judge. Its v1 scenarios are selected for measured headroom, using simulator forks to bound how much better dispatching could be ([method](https://github.com/governor-labs/waremax/blob/main/docs/headroom.md)).
 
 **[opsgym](https://github.com/skelf-labs/opsgym)** · RL environments<br>
 Procedural operations-research tasks (scheduling, routing, packing, rostering, batching and perturb-and-repair) with exact verifiers scored against a solver-certified optimum. Gymnasium, reasoning-gym and verifiers interfaces.

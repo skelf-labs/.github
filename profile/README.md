@@ -57,13 +57,20 @@ beyond the places that built them. We work in that tradition.
 
 Every public release is open to contributions. Comment on an issue to claim it.
 
-**Pick a track:**
+### Contributor tracks
 
-- **GPU kernel correctness** (gpuemu, gpuemu-corpus; Rust and Python): [good first issues](https://github.com/search?q=repo:skelf-labs/gpuemu+repo:skelf-labs/gpuemu-corpus+is:issue+is:open+label:%22good+first+issue%22&type=issues)
-- **Hardware-aware systems** (numaperf; Rust): [good first issues](https://github.com/search?q=repo:skelf-labs/numaperf+is:issue+is:open+label:%22good+first+issue%22&type=issues)
-- **RL environments** (opsgym; Python): [good first issues](https://github.com/search?q=repo:skelf-labs/opsgym+is:issue+is:open+label:%22good+first+issue%22&type=issues)
-- **No code: awesome lists** ([GPU kernel correctness](https://github.com/skelf-labs/awesome-gpu-kernel-correctness), [GPU simulators](https://github.com/skelf-labs/awesome-gpu-simulators)): [list entries](https://github.com/search?q=repo:skelf-labs/awesome-gpu-kernel-correctness+repo:skelf-labs/awesome-gpu-simulators+is:issue+is:open+label:%22good+first+issue%22&type=issues)
-- **Integrations** (KernelBench, BackendBench, pytest, TRL, lm-evaluation-harness, Inspect AI): [integration issues](https://github.com/search?q=org:skelf-labs+is:issue+is:open+label:integration&type=issues)
+Each track is a discussion thread for a kind of engineer you might want to become, with a ladder of tickets from a first PR to stretch work:
+
+- [GPU kernel engineer](https://github.com/orgs/skelf-labs/discussions/18): CUDA, Triton and PTX correctness (gpuemu, gpuemu-corpus)
+- [LLM inference engineer](https://github.com/orgs/skelf-labs/discussions/19): serving runtimes, bundles and quantisation (gpuabi, smid)
+- [Distributed training engineer](https://github.com/orgs/skelf-labs/discussions/20): collectives, overlap and FP8 (obuka)
+- [Systems performance engineer](https://github.com/orgs/skelf-labs/discussions/21): NUMA, latency and Rust runtimes (numaperf)
+- [RL environments engineer](https://github.com/orgs/skelf-labs/discussions/22): verifiable worlds and baselines (opsgym)
+- [Research and evaluation engineer](https://github.com/orgs/skelf-labs/discussions/23): benchmarks, receipts and controls (every project)
+- [Agent integration engineer](https://github.com/orgs/skelf-labs/discussions/24): MCP, plugins and coding agents (every project)
+- [Curator and technical writer](https://github.com/orgs/skelf-labs/discussions/25): lists, docs and tutorials, little or no code (the awesome lists)
+
+Start with [Pick a track](https://github.com/orgs/skelf-labs/discussions/26), browse the [roadmap board](https://github.com/orgs/skelf-labs/projects/1), or grab a small ticket from the [good-first-issue roundup](https://github.com/orgs/skelf-labs/discussions/27). Integrations with tools people already use (KernelBench, BackendBench, pytest, TRL, lm-evaluation-harness, Inspect AI) are labelled [`integration`](https://github.com/search?q=org:skelf-labs+is:issue+is:open+label:integration&type=issues).
 
 Ready for something bigger? See [help wanted](https://github.com/search?q=org:skelf-labs+is:issue+is:open+label:%22help+wanted%22&type=issues).
 

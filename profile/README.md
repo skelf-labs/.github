@@ -15,6 +15,15 @@ Correctness testing for CUDA and Triton kernels: operator-aware input fuzzing, C
 **[numaperf](https://github.com/skelf-labs/numaperf)** · GPU & runtime<br>
 A NUMA-first runtime for latency-critical Rust: explicit memory placement, thread pinning and work scheduling, so you can find out whether NUMA is behind your p99. [Site](https://numaperf.skelfresearch.com) · [docs](https://docs.skelfresearch.com/numaperf).
 
+**[smid](https://github.com/skelf-labs/smid)** · GPU & runtime<br>
+Rust research libraries that compile one known LLM deployment into a sealed, checkable `.smid` bundle under an exact-quality contract. Best retained result so far: 0.356× tuned vLLM throughput on one NVIDIA L4 at matched quality, published as a negative result ([receipts](https://github.com/skelf-labs/smid/blob/main/CLAIMS.md)).
+
+**[obuka](https://github.com/skelf-labs/obuka)** · GPU & runtime<br>
+A Rust control plane and PyTorch SDK that plans collective topology, gradient overlap and FP8 together for multi-GPU training. Early: single runs per arm on shared hosts, and the README lists what the measured speedups do and don't show ([claims](https://github.com/skelf-labs/obuka/blob/main/CLAIMS.md)).
+
+**[gpuabi](https://github.com/skelf-labs/gpuabi)** · GPU & runtime<br>
+A small, versioned interface between LLM serving front-ends and an inference loop that stays on the GPU, for NVIDIA and AMD. Pre-alpha: the CPU mock backend passes its 96 tests, and no real-weight inference has run yet.
+
 **[waremax](https://github.com/darg-labs/waremax)** · RL environments<br>
 A deterministic warehouse world for reinforcement learning: versioned Gymnasium environments, baselines over 30 seeds with confidence intervals, and an experimental tool interface for LLM agents scored by the simulator, not a judge. Its v1 scenarios are selected for measured headroom, using simulator forks to bound how much better dispatching could be ([method](https://github.com/darg-labs/waremax/blob/main/docs/headroom.md)).
 

@@ -41,6 +41,27 @@ beyond the places that built them. We work in that tradition.
 
 *Skelf* is Scots for a thin layer, a lamina or a splinter. We build the stack one layer at a time.
 
+## Contribute
+
+Every public release is open to contributions. Comment on an issue to claim it.
+
+**Pick a track:**
+
+- **GPU kernel correctness** (gpuemu, gpuemu-corpus; Rust and Python): [good first issues](https://github.com/search?q=repo:skelf-labs/gpuemu+repo:skelf-labs/gpuemu-corpus+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **RL environments** (opsgym; Python): [good first issues](https://github.com/search?q=repo:skelf-labs/opsgym+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **No code: awesome lists** ([GPU kernel correctness](https://github.com/skelf-labs/awesome-gpu-kernel-correctness), [GPU simulators](https://github.com/skelf-labs/awesome-gpu-simulators)): [list entries](https://github.com/search?q=repo:skelf-labs/awesome-gpu-kernel-correctness+repo:skelf-labs/awesome-gpu-simulators+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **Integrations** (KernelBench, BackendBench, pytest, TRL, lm-evaluation-harness, Inspect AI): [integration issues](https://github.com/search?q=org:skelf-labs+is:issue+is:open+label:integration&type=issues)
+
+Ready for something bigger? See [help wanted](https://github.com/search?q=org:skelf-labs+is:issue+is:open+label:%22help+wanted%22&type=issues).
+
+**Finished one? Try a second project:**
+
+- **gpuemu + gpuemu-corpus:** the corpus is gpuemu's companion dataset (seeded kernel bugs and correct controls) and its CI re-runs gpuemu's verdicts on every push, so a change in one is checked in the other.
+- **gpuemu + awesome-gpu-kernel-correctness:** after working on one correctness tool, you know what belongs in the list of the others.
+- **opsgym + [waremax](https://github.com/darg-labs/waremax):** both are verifier-scored Gymnasium environments; opsgym's README calls waremax its long-horizon counterpart.
+
+Merged a pull request? Add yourself to **[Skelf Labs talent](https://github.com/skelf-labs/talent)**, where your page links your merged work ([how to join](https://github.com/skelf-labs/talent/blob/main/JOINING.md)). More in the [contributing guide](https://github.com/skelf-labs/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/skelf-labs/.github/blob/main/STANDING-OUT.md).
+
 ## Contributors
 
 <!-- contributors:start -->

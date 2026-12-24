@@ -104,6 +104,7 @@ Merged a pull request? Add yourself to **[Skelf Labs talent](https://github.com/
 <a href="https://github.com/gravion-ux"><img src="https://github.com/gravion-ux.png?size=96" width="48" height="48" alt="gravion-ux" title="gravion-ux"></a>
 <a href="https://github.com/jay23606"><img src="https://github.com/jay23606.png?size=96" width="48" height="48" alt="jay23606" title="jay23606"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
+<a href="https://github.com/vashisht-k"><img src="https://github.com/vashisht-k.png?size=96" width="48" height="48" alt="vashisht-k" title="vashisht-k"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Askelf-labs+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues), take an item from the [roadmap](https://github.com/orgs/skelf-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/skelf-labs/discussions).

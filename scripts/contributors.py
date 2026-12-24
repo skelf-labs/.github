@@ -295,11 +295,21 @@ def rank(people):
 def render(ranked, cfg, org):
     board = cfg.get("board_url") or "https://github.com/orgs/%s/projects/1" % org
     discussions = cfg.get("discussions_url") or "https://github.com/orgs/%s/discussions" % org
-    invite = (
-        "Thank you to everyone who has contributed code, issues and ideas. "
-        "Want to see your face here? Start with a [good first issue](%s) "
-        "or say hello in [Discussions](%s)." % (board, discussions)
-    )
+    first = cfg.get("good_first_issues_url") or board
+    roadmap = "" if first == board else ", take an item from the [roadmap](%s)" % board
+    if ranked:
+        invite = (
+            "Thank you to everyone who has contributed code, issues and ideas. "
+            "Want to see your face here? Start with a [good first issue](%s)%s "
+            "or say hello in [Discussions](%s)." % (first, roadmap, discussions)
+        )
+    else:
+        invite = (
+            "No one is on the wall yet. **Be the first:** pick a "
+            "[good first issue](%s)%s or say hello in [Discussions](%s). "
+            "Merged pull requests, issues and discussion threads all count, "
+            "and the wall is rebuilt every week." % (first, roadmap, discussions)
+        )
     limit = int(cfg.get("max", 100))
     lines = [START, ""]
     if ranked:

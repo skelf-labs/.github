@@ -13,7 +13,7 @@ code, environments and results so anyone can check the work, including the exper
 Correctness testing for CUDA and Triton kernels: operator-aware input fuzzing, CPU reference checks and replayable failures. Its evaluation corpus, [gpuemu-corpus](https://github.com/skelf-labs/gpuemu-corpus), is public: 26 operations, 10 seeded bugs and 16 correct controls.
 
 **[numaperf](https://github.com/skelf-labs/numaperf)** · GPU & runtime<br>
-A NUMA-first runtime for latency-critical Rust: explicit memory placement, thread pinning and work scheduling, so you can find out whether NUMA is behind your p99. [Site](https://numaperf.skelfresearch.com) · [docs](https://docs.skelfresearch.com/numaperf).
+A NUMA-first runtime for latency-critical Rust: explicit memory placement, thread pinning and work scheduling, so you can find out whether NUMA is behind your p99. [Docs](https://github.com/skelf-labs/numaperf#documentation).
 
 **[smid](https://github.com/skelf-labs/smid)** · GPU & runtime<br>
 Rust research libraries that compile one known LLM deployment into a sealed, checkable `.smid` bundle under an exact-quality contract. Best retained result so far: 0.356× tuned vLLM throughput on one NVIDIA L4 at matched quality, published as a negative result ([receipts](https://github.com/skelf-labs/smid/blob/main/CLAIMS.md)).
@@ -29,6 +29,13 @@ A deterministic warehouse world for reinforcement learning: versioned Gymnasium 
 
 **[opsgym](https://github.com/skelf-labs/opsgym)** · RL environments<br>
 Procedural operations-research tasks (scheduling, routing, packing, rostering, batching and perturb-and-repair) with exact verifiers scored against a solver-certified optimum. Gymnasium, reasoning-gym and verifiers interfaces.
+
+## Curated lists
+
+- **[Awesome GPU Kernel Correctness](https://github.com/skelf-labs/awesome-gpu-kernel-correctness)**: open tools, benchmarks and papers for checking that GPU kernels compute the right answer (fuzzers, oracles, race and floating-point checkers, verifiers).
+- **[Awesome GPU Simulators](https://github.com/skelf-labs/awesome-gpu-simulators)**: open GPU simulators, emulators, CPU back ends, performance models and papers for running GPU code without the GPU.
+
+Both lists include our own projects. Those entries are marked as ours and meet the same inclusion criteria as every other entry. Suggestions are welcome as pull requests.
 
 ## Research areas
 

@@ -98,12 +98,13 @@ Merged a pull request? Add yourself to **[Skelf Labs talent](https://github.com/
 <a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
 <a href="https://github.com/k48561276-a11y"><img src="https://github.com/k48561276-a11y.png?size=96" width="48" height="48" alt="k48561276-a11y" title="k48561276-a11y"></a>
 <a href="https://github.com/ShashankS1011"><img src="https://github.com/ShashankS1011.png?size=96" width="48" height="48" alt="ShashankS1011" title="ShashankS1011"></a>
-<a href="https://github.com/GodBoii"><img src="https://github.com/GodBoii.png?size=96" width="48" height="48" alt="GodBoii" title="GodBoii"></a>
 <a href="https://github.com/zakehowell"><img src="https://github.com/zakehowell.png?size=96" width="48" height="48" alt="zakehowell" title="zakehowell"></a>
+<a href="https://github.com/GodBoii"><img src="https://github.com/GodBoii.png?size=96" width="48" height="48" alt="GodBoii" title="GodBoii"></a>
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/RishiGoswami-code"><img src="https://github.com/RishiGoswami-code.png?size=96" width="48" height="48" alt="RishiGoswami-code" title="RishiGoswami-code"></a>
+<a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/gravion-ux"><img src="https://github.com/gravion-ux.png?size=96" width="48" height="48" alt="gravion-ux" title="gravion-ux"></a>
 <a href="https://github.com/jay23606"><img src="https://github.com/jay23606.png?size=96" width="48" height="48" alt="jay23606" title="jay23606"></a>
-<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/vashisht-k"><img src="https://github.com/vashisht-k.png?size=96" width="48" height="48" alt="vashisht-k" title="vashisht-k"></a>
 </p>
 
